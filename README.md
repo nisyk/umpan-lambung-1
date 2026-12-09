@@ -12,3 +12,9 @@ By: NISY
 | 04. Diagram Blok            | 14 Oktober 2026   | 22 Oktober 2026     | ![Diagram Blok](diagram-blok/diagramblok.pdf)           |
 | 05. Prosedur Diagram Blok   | 14 Oktober 2026   | 22 Oktober 2026     | ![Diagram Blok P](diagram-blok/analisisdiagramblok.pdf) |
 | 06. Karakteristik Orde Satu | 14 Oktober 2026   | 22 Oktober 2026     | ![Pendahuluan6](karakteristiko1/pendahuluan6.pdf)       |
+| 11. Galat dan Kepresisian		| November 2026			| 10 Desember 2026		| ![Galat dan Kepresisian](abis_uts/week11.pdf)|
+| 12. Kestabilan 1						| November 2026			| 10 Desember 2026		| ![Kestabilan 1](abis_uts/week12.pdf)							|
+|	13. Kestabilan 2						| Desember 2026			| 10 Desember 2026		|	 ![Kestabilan 2](abis_uts/week13.pdf)							|
+
+
+
